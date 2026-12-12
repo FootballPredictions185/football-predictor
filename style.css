@@ -99,3 +99,10 @@ footer {
   font-size: 12px;
   color: #64748b;
 }
+.league { font-size: 0.8rem; color: #94a3b8; text-transform: uppercase; letter-spacing: 1px; }
+.best-bet-box { background: #facc15; color: #0f172a; padding: 20px; border-radius: 12px; text-align: center; margin-bottom: 25px; }
+.best-bet-box h2 { margin-bottom: 8px; }
+.best-tip { font-size: 1.2rem; font-weight: bold; margin: 10px 0; }
+.disclaimer { font-size: 0.75rem; opacity: 0.8; }
+.share-btn { background: #25D366; color: white; border: none; padding: 10px 18px; border-radius: 20px; font-weight: bold; cursor: pointer; margin-top: 10px; }
+.footer-note { text-align: center; color: #94a3b8; font-size: 0.85rem; margin-top: 30px; }
