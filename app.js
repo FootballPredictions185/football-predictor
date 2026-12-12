@@ -20,15 +20,18 @@ function predict(match) {
   let homeWin = Math.round((homeExpected / total) * 60 + 10);
   let awayWin = Math.round((awayExpected / total) * 60 + 5);
   let draw = 100 - homeWin - awayWin;
-  let best = homeWin > awayWin ? `Home Win - ${match.home}` : `Away Win - ${match.away}`;
+  let best = homeWin > awayWin ? "Home Win - " + match.home : "Away Win - " + match.away;
   if (draw > homeWin && draw > awayWin) best = "Draw";
   let confidence = Math.max(homeWin, awayWin, draw);
   return { homeExpected, awayExpected, homeWin, draw, awayWin, best, confidence };
 }
 
-document.getElementById("today-date").textContent = "Today's Predictions - " + new Date().toDateString();
+const todayEl = document.getElementById("today-date");
+if (todayEl) todayEl.textContent = "Today's Predictions - " + new Date().toDateString();
 
 const container = document.getElementById("matches");
+if (container) container.innerHTML = "";
+
 let bestBet = null;
 let bestConfidence = 0;
 
@@ -49,11 +52,12 @@ matches.forEach(m => {
       <div class="prob-box"><span>Away Win</span><strong>${p.awayWin}%</strong></div>
     </div>
   `;
-  container.appendChild(div);
+  if (container) container.appendChild(div);
 });
 
-if (bestBet) {
-  document.getElementById("best-bet").innerHTML = `
+const bestEl = document.getElementById("best-bet");
+if (bestEl && bestBet) {
+  bestEl.innerHTML = `
     <span class="best-label">⭐ BEST BET OF THE DAY</span>
     <h3>${bestBet.match.home} vs ${bestBet.match.away}</h3>
     <p>Tip: <strong>${bestBet.prediction.best}</strong> - Confidence: ${bestBet.prediction.confidence}%</p>
@@ -61,7 +65,10 @@ if (bestBet) {
   `;
 }
 
-document.getElementById("shareBtn").addEventListener("click", function() {
-  const text = `Check today's football predictions! Best Bet: ${bestBet.match.home} vs ${bestBet.match.away} - ${bestBet.prediction.best} (${bestBet.prediction.confidence}%) - ${window.location.href}`;
-  const text = `Check today's football predictions! ...`
-});
+const shareBtn = document.getElementById("shareBtn");
+if (shareBtn) {
+  shareBtn.addEventListener("click", function() {
+    const text = "Check today's football predictions! Best Bet: " + bestBet.match.home + " vs " + bestBet.match.away + " - " + bestBet.prediction.best + " (" + bestBet.prediction.confidence + "%) - https://bit.ly/4Ad68ZL";
+    window.open("https://wa.me/?text=" + encodeURIComponent(text), "_blank");
+  });
+}
