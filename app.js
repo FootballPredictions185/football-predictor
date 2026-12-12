@@ -36,7 +36,7 @@ matches.forEach(m => {
   const p = predict(m);
   const div = document.createElement("div");
   div.className = "match-card";
-   div.innerHTML = `
+  div.innerHTML = `
     <h3>${m.home} vs ${m.away}</h3>
     <div class="score">Expected: ${p.homeExpected.toFixed(1)} - ${p.awayExpected.toFixed(1)}</div>
     <div class="probabilities">
@@ -45,3 +45,5 @@ matches.forEach(m => {
       <div class="prob-box"><span>Away Win</span><strong>${p.awayWin}%</strong></div>
     </div>
   `;
+  container.appendChild(div);
+});
