@@ -4,7 +4,6 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Football Predictor - Today's Predictions</title>
-  <meta name="description" content="Free daily football predictions, expected scores and win probabilities.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,23 +11,56 @@
     <h1>Football Predictor</h1>
     <p id="today-date">Today's Predictions</p>
   </header>
-
   <main>
     <div id="best-bet" class="best-bet-card"></div>
-
     <div class="share-box">
       <button id="shareBtn">Share on WhatsApp</button>
       <p>Share today's predictions with your friends</p>
     </div>
-
     <h2>All Matches</h2>
     <div id="matches"></div>
   </main>
-
   <footer>
     <p>Predictions are based on recent form. Football is unpredictable, please bet responsibly. 18+</p>
   </footer>
 
-  <script src="app.js"></script>
+<script>
+const matches = [
+  { home: "Arsenal", away: "Chelsea", homeLast5Goals: 9, awayLast5Goals: 6, homeLast5Conceded: 4, awayLast5Conceded: 7 },
+  { home: "Man City", away: "Liverpool", homeLast5Goals: 11, awayLast5Goals: 10, homeLast5Conceded: 5, awayLast5Conceded: 6 },
+  { home: "Real Madrid", away: "Sevilla", homeLast5Goals: 12, awayLast5Goals: 5, homeLast5Conceded: 3, awayLast5Conceded: 9 },
+  { home: "Barcelona", away: "Real Sociedad", homeLast5Goals: 10, awayLast5Goals: 7, homeLast5Conceded: 5, awayLast5Conceded: 6 },
+  { home: "Inter Milan", away: "Juventus", homeLast5Goals: 8, awayLast5Goals: 7, homeLast5Conceded: 4, awayLast5Conceded: 5 },
+  { home: "Bayern Munich", away: "Dortmund", homeLast5Goals: 14, awayLast5Goals: 9, homeLast5Conceded: 6, awayLast5Conceded: 8 },
+  { home: "Man United", away: "Tottenham", homeLast5Goals: 7, awayLast5Goals: 8, homeLast5Conceded: 7, awayLast5Conceded: 7 },
+  { home: "PSG", away: "Marseille", homeLast5Goals: 11, awayLast5Goals: 8, homeLast5Conceded: 4, awayLast5Conceded: 6 }
+];
+function predict(m){
+  const ha=m.homeLast5Goals/5, aa=m.awayLast5Goals/5, hd=m.homeLast5Conceded/5, ad=m.awayLast5Conceded/5;
+  const he=(ha+ad)/2, ae=(aa+hd)/2, total=he+ae;
+  let hw=Math.round((he/total)*60+10), aw=Math.round((ae/total)*60+5), d=100-hw-aw;
+  let best=hw>aw?"Home Win - "+m.home:"Away Win - "+m.away;
+  if(d>hw && d>aw) best="Draw";
+  return {he,ae,hw,aw,d,best,conf:Math.max(hw,aw,d)};
+}
+document.getElementById("today-date").textContent = "Today's Predictions - " + new Date().toDateString();
+const container=document.getElementById("matches");
+let bestBet=null, bestConf=0;
+matches.forEach(m=>{
+  const p=predict(m);
+  if(p.conf>bestConf){bestConf=p.conf; bestBet={m,p};}
+  const div=document.createElement("div");
+  div.className="match-card";
+  div.innerHTML=`<h3>${m.home} vs ${m.away}</h3><div class="score">Expected: ${p.he.toFixed(1)} - ${p.ae.toFixed(1)}</div><div class="probabilities"><div class="prob-box"><span>Home Win</span><strong>${p.hw}%</strong></div><div class="prob-box"><span>Draw</span><strong>${p.d}%</strong></div><div class="prob-box"><span>Away Win</span><strong>${p.aw}%</strong></div></div>`;
+  container.appendChild(div);
+});
+if(bestBet){
+  document.getElementById("best-bet").innerHTML=`<span class="best-label">⭐ BEST BET OF THE DAY</span><h3>${bestBet.m.home} vs ${bestBet.m.away}</h3><p>Tip: <strong>${bestBet.p.best}</strong> - Confidence: ${bestBet.p.conf}%</p><p>Expected Score: ${bestBet.p.he.toFixed(1)} - ${bestBet.p.ae.toFixed(1)}</p>`;
+}
+document.getElementById("shareBtn").addEventListener("click",function(){
+  const text="Check today's football predictions! Best Bet: "+bestBet.m.home+" vs "+bestBet.m.away+" - "+bestBet.p.best+" ("+bestBet.p.conf+"%) - https://bit.ly/4Ad68ZL";
+  window.open("https://wa.me/?text="+encodeURIComponent(text),"_blank");
+});
+</script>
 </body>
 </html>
