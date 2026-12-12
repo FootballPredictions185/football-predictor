@@ -63,5 +63,5 @@ if (bestBet) {
 
 document.getElementById("shareBtn").addEventListener("click", function() {
   const text = `Check today's football predictions! Best Bet: ${bestBet.match.home} vs ${bestBet.match.away} - ${bestBet.prediction.best} (${bestBet.prediction.confidence}%) - ${window.location.href}`;
-  window.open("https://wa.me/?text=" + encodeURIComponent(text), "_blank");
+  const text = `Check today's football predictions! ...`
 });
