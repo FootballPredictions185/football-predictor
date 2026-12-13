@@ -1,83 +1,71 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Football Predictor - Daily Real Predictions</title>
+<title>Football Predictor - Tomorrow Predictions + Livescore + Odds</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
-body{font-family:Arial;background:#0f172a;color:white;padding:15px;max-width:600px;margin:auto}
+body{font-family:Arial;background:#0f172a;color:white;padding:15px;max-width:650px;margin:auto}
 h1{color:#facc15;text-align:center}
 .card{background:#1e293b;padding:15px;margin:10px 0;border-radius:10px}
 .best{border:2px solid #facc15;background:#422006}
 .time{color:#94a3b8;font-size:13px}
 a{color:#22c55e}
-.pred{color:#facc15;font-weight:bold;margin-top:5px}
+.pred{color:#facc15;font-weight:bold;margin-top:6px}
 .info{color:#cbd5e1;font-size:13px;margin-top:5px}
+.odds{display:flex;gap:8px;margin-top:10px}
+.odds div{flex:1;background:#0f172a;border:1px solid #334155;border-radius:8px;text-align:center;padding:8px 2px;font-size:13px}
+.odds b{display:block;color:#facc15;font-size:15px}
+.live{background:#dc2626;color:#fff;padding:3px 8px;border-radius:20px;font-size:12px;font-weight:bold}
 .ticket{background:#1e293b;border:2px solid #facc15;padding:15px;border-radius:10px;margin:10px 0}
 .vip{background:linear-gradient(135deg,#facc15,#f97316);color:#000;padding:15px;border-radius:10px;text-align:center;margin:15px 0}
 .vip a{background:#000;color:#facc15;padding:12px 20px;border-radius:8px;display:inline-block;font-weight:bold;margin-top:10px;text-decoration:none}
 .wa{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;padding:12px 16px;border-radius:50px;font-weight:bold;text-decoration:none;z-index:999}
+.livebox{background:#000;border-radius:10px;overflow:hidden;margin:10px 0}
+.livebox iframe{width:100%;height:480px;border:0}
+.btnlive{display:block;background:#dc2626;color:#fff;text-align:center;padding:13px;border-radius:10px;font-weight:bold;text-decoration:none;margin:10px 0}
 </style>
 </head>
 <body>
 <h1>⚽ Football Predictor</h1>
 <p style="text-align:center">Daily Real Predictions - FREE | 18+ Gamble Responsibly</p>
-<p style="text-align:center;color:#facc15">📅 TODAY - Sun Dec 13 | All Times Kenya Time (EAT)</p>
+<p style="text-align:center;color:#facc15">📅 TOMORROW - Mon Dec 14 | All Times Kenya Time (EAT)</p>
+
+<!-- LIVESCORE BUTTON + LIVE WIDGET -->
+<a class="btnlive" href="https://www.livescore.com/en/" target="_blank">🔴 CLICK HERE FOR LIVE SCORES - Updates Every Minute</a>
+<div class="livebox">
+<iframe src="https://www.livescore.com/en/football/" loading="lazy"></iframe>
+</div>
+<p style="text-align:center;font-size:12px;color:#94a3b8">If livescore does not load inside, click the red button above - it will open LiveScore.</p>
 
 <div class="ticket">
-<b>🎯 SAFE TICKET OF THE DAY</b><br>
-1. Inter Win vs Torino - 5:00 PM<br>
-2. Real Madrid Win vs Osasuna - 11:00 PM<br>
-3. Bayern Munich Win vs Hoffenheim - 7:30 PM<br>
-4. Arsenal 1X vs Bournemouth - 5:00 PM
+<b>🎯 SAFE TICKET - TOMORROW</b><br>
+1. Juventus Win vs Monza - 10:45 PM<br>
+2. Atalanta Win vs Genoa - 8:30 PM<br>
+3. Benfica 1X vs Braga - 11:15 PM
 </div>
 
 <div class="card best">
 <b>🔥 BEST BET OF THE DAY</b><br>
-Real Madrid vs Osasuna - Real Madrid to WIN (77.7%)<br>
-<span class="time">Kick-off 11:00 PM EAT | Expected 2-0</span>
-<div class="info">H2H: Madrid unbeaten in last 11 home vs Osasuna, won 9. Osasuna only 1 away win all season.</div>
+Juventus vs Monza - Juventus to WIN<br>
+<span class="time">Kick-off 10:45 PM EAT | Expected 2-0</span>
+<div class="info">Juventus 72.5% win chance. Monza fighting relegation, lost last 3 away.</div>
+<div class="odds"><div>1 - Home<b>1.40</b></div><div>X - Draw<b>4.80</b></div><div>2 - Away<b>7.50</b></div></div>
+<div class="pred">Prediction: Juventus Win + Over 1.5</div>
 </div>
-
-<div class="card best">
-<b>⭐ BANKER</b><br>
-Inter vs Torino - Inter to WIN<br>
-<span class="time">Kick-off 5:00 PM EAT | Expected 3-1</span>
-<div class="info">Inter won last 5 home games, scored 4 in each of last 3 league games.</div>
-<div class="pred">Prediction: Inter Win + Over 2.5</div>
-</div>
-
-<h2>🏴󐁧󐁢󐁥󐁮󐁧󐁿 Premier League</h2>
-<div class="card"><b>Arsenal vs Bournemouth</b><br><span class="time">5:00 PM EAT | Emirates Stadium</span><div class="info">Form: Arsenal 1st (31 pts), drew last 4. H2H: Bournemouth won 3 of last 4, won 2-1 on last 2 visits to Emirates.</div><div class="pred">Prediction: Arsenal 2-1 | 1X + Over 1.5 / BTTS YES</div></div>
-<div class="card"><b>Brighton vs Everton</b><br><span class="time">5:00 PM EAT</span><div class="info">Brighton drew 1-1 vs Forest. Everton drew 2-2 vs Fulham.</div><div class="pred">Prediction: Brighton 3-1 | Home Win / Over 2.5</div></div>
-<div class="card"><b>Sunderland vs Nottingham Forest</b><br><span class="time">5:00 PM EAT</span><div class="info">Sunderland 18th (12 pts), Forest 15th (14 pts) - Relegation fight.</div><div class="pred">Prediction: Under 2.5 Goals</div></div>
-<div class="card"><b>Coventry vs Aston Villa</b><br><span class="time">7:30 PM EAT</span><div class="info">Over 2.5 in 5 of last 6 Coventry games.</div><div class="pred">Prediction: BTTS YES + Over 2.5</div></div>
-<div class="card"><b>Crystal Palace vs Man United</b><br><span class="time">10:00 PM EAT | Selhurst Park</span><div class="info">H2H: United won both last season. Before that Palace won 3 of 4, incl 4-0 in May 2024. Opta: Palace 39.3% / Draw 26.6% / Utd 34.1%</div><div class="pred">Prediction: Man Utd 2-1 | Over 2.5 / BTTS YES</div></div>
 
 <h2>🇮🇹 Serie A</h2>
-<div class="card"><b>Lazio vs AS Roma - DERBY</b><br><span class="time">2:30 PM EAT</span><div class="info">Lazio 1st, Roma 2nd, 3 pts apart.</div><div class="pred">Prediction: Lazio 2-1 | 1X + Over 1.5</div></div>
-<div class="card"><b>Inter vs Torino</b><br><span class="time">5:00 PM EAT</span><div class="pred">Prediction: Inter 3-1 | Inter Win + Over 2.5</div></div>
-<div class="card"><b>Parma vs Fiorentina</b><br><span class="time">8:00 PM EAT</span><div class="info">Parma last, only 5 home goals.</div><div class="pred">Prediction: Parma 1-2 | Away Win / Over 1.5</div></div>
-<div class="card"><b>Napoli vs AC Milan</b><br><span class="time">10:45 PM EAT</span><div class="info">Milan won 6 in a row. Napoli 14 pts behind.</div><div class="pred">Prediction: Napoli 1-2 | Milan Win / BTTS YES</div></div>
+<div class="card"><b>Atalanta vs Genoa</b> <span class="live">TOMORROW</span><br><span class="time">8:30 PM EAT | New Balance Arena, Bergamo</span><div class="info">Atalanta at home very strong, Genoa struggling away.</div><div class="odds"><div>1 - Home<b>1.55</b></div><div>X - Draw<b>4.20</b></div><div>2 - Away<b>5.80</b></div></div><div class="pred">Prediction: Atalanta 2-0 | Home Win + Under 3.5</div><a href="https://www.livescore.com/en/football/italy/serie-a/" target="_blank">▶️ Watch Livescore</a></div>
+
+<div class="card"><b>Juventus vs Monza</b><br><span class="time">10:45 PM EAT | Allianz Stadium</span><div class="info">Juventus unbeaten at home vs Monza in last 4 meetings.</div><div class="odds"><div>1 - Home<b>1.40</b></div><div>X - Draw<b>4.80</b></div><div>2 - Away<b>7.50</b></div></div><div class="pred">Prediction: Juventus 2-0 | Home Win</div><a href="https://www.livescore.com/en/football/italy/serie-a/" target="_blank">▶️ Watch Livescore</a></div>
+
+<h2>🏴󐁧󐁢󐁥󐁮󐁧󐁿 Premier League</h2>
+<div class="card"><b>Hull City vs Tottenham</b><br><span class="time">11:00 PM EAT | MKM Stadium</span><div class="info">Hull 21% / Draw 26% / Tottenham 53%. Tottenham need win to stay top 6.</div><div class="odds"><div>1 - Home<b>4.50</b></div><div>X - Draw<b>3.90</b></div><div>2 - Away<b>1.75</b></div></div><div class="pred">Prediction: Tottenham 2-1 | Away Win / Over 2.5 / BTTS YES</div><a href="https://www.livescore.com/en/football/england/premier-league/" target="_blank">▶️ Watch Livescore</a></div>
 
 <h2>🇪🇸 La Liga</h2>
-<div class="card"><b>Atletico Madrid vs Valencia</b><br><span class="time">4:00 PM EAT</span><div class="pred">Prediction: Atletico Win or Draw + Over 1.5</div></div>
-<div class="card"><b>Deportivo La Coruna vs Athletic Bilbao</b><br><span class="time">6:15 PM EAT</span><div class="pred">Prediction: BTTS YES</div></div>
-<div class="card"><b>Real Sociedad vs Getafe</b><br><span class="time">8:30 PM EAT</span><div class="info">Over 2.5 in 6 of last 6 Real Sociedad games.</div><div class="pred">Prediction: Over 2.5 Goals</div></div>
-<div class="card"><b>Real Madrid vs Osasuna</b><br><span class="time">11:00 PM EAT | Bernabeu</span><div class="pred">Prediction: Real Madrid 2-0 | Home Win + Under 3.5</div></div>
+<div class="card"><b>Espanyol vs Celta Vigo</b><br><span class="time">11:00 PM EAT | RCDE Stadium</span><div class="info">Very balanced: Espanyol 36% / Draw 30% / Celta 34%.</div><div class="odds"><div>1 - Home<b>2.60</b></div><div>X - Draw<b>3.20</b></div><div>2 - Away<b>2.75</b></div></div><div class="pred">Prediction: Espanyol 1-1 | Draw / BTTS YES</div><a href="https://www.livescore.com/en/football/spain/laliga/" target="_blank">▶️ Watch Livescore</a></div>
 
-<h2>🇩🇪 Bundesliga</h2>
-<div class="card"><b>Mainz vs Freiburg</b><br><span class="time">5:30 PM EAT</span><div class="info">Freiburg unbeaten in last 6.</div><div class="pred">Prediction: X2 + Under 3.5</div></div>
-<div class="card"><b>Hoffenheim vs Bayern Munich</b><br><span class="time">7:30 PM EAT</span><div class="pred">Prediction: Bayern Win + Over 2.5</div></div>
-<div class="card"><b>Werder Bremen vs Bayer Leverkusen</b><br><span class="time">9:30 PM EAT</span><div class="info">Leverkusen won 5 of last 6.</div><div class="pred">Prediction: Leverkusen Win + Over 2.5</div></div>
-
-<h2>🇫🇷 Ligue 1</h2>
-<div class="card"><b>Lorient vs Lille</b><br><span class="time">5:00 PM EAT</span><div class="pred">Prediction: Lille 1-0 | Under 2.5</div></div>
-<div class="card"><b>Rennes vs Monaco</b><br><span class="time">7:15 PM EAT</span><div class="pred">Prediction: Rennes 2-1 | Home Win</div></div>
-<div class="card"><b>Lyon vs Marseille - LE CLASSIQUE</b><br><span class="time">10:45 PM EAT</span><div class="info">Lyon 4th, Marseille 2nd, 1 pt apart.</div><div class="pred">Prediction: Lyon 1-1 | Draw / Under 2.5</div></div>
-
-<h2>🇰🇪 Kenya - FKF Premier League</h2>
-<div class="card"><b>Shabana vs Bandari</b><br><span class="time">2:00 PM EAT | Afraha Stadium</span><div class="pred">Prediction: 1X + Under 2.5</div></div>
-<div class="card"><b>AFC Leopards vs APS Bomet</b><br><span class="time">4:00 PM EAT | Wang'uru Stadium</span><div class="info">Last 5: Leopards W2 D2 L1, Bomet W2 D3 L0.</div><div class="pred">Prediction: Leopards 2-0 | Home Win + Under 2.5</div></div>
+<h2>🇵🇹 Portugal</h2>
+<div class="card"><b>Benfica vs SC Braga</b><br><span class="time">11:15 PM EAT</span><div class="info">Benfica at home favourites, Braga always scores away.</div><div class="odds"><div>1 - Home<b>1.65</b></div><div>X - Draw<b>3.80</b></div><div>2 - Away<b>5.00</b></div></div><div class="pred">Prediction: Benfica 2-1 | Home Win / BTTS YES</div><a href="https://www.livescore.com/en/football/portugal/primeira-liga/" target="_blank">▶️ Watch Livescore</a></div>
 
 <div class="vip">
 <b>🔥 JOIN VIP - 500 KES / Week</b><br>
@@ -85,8 +73,7 @@ Get 5 Odds Daily on WhatsApp<br>
 <a href="https://wa.me/254743387689?text=Hi%20I%20want%20VIP">📲 JOIN VIP ON WHATSAPP</a>
 </div>
 
-<p style="text-align:center">Yesterday: Man City 3-3 Chelsea ✅ Over 2.5, Newcastle 3-0 Ipswich ✅, Liverpool 0-0 Leeds ✅ Under 3.5, Brentford 2-0 Fulham ✅, Barcelona 6-0 Malaga ✅</p>
-<p style="text-align:center">Predictions are for information only. No guaranteed wins.</p>
+<p style="text-align:center;font-size:12px;color:#94a3b8">Odds are average market odds, they change before kickoff. Check your bookmaker for final odds.<br>Predictions are for information only. No guaranteed wins.</p>
 
 <!-- ADSTERRA ADS - DO NOT DELETE -->
 <script data-cfasync="false" src="https://czernik.org/14/0e3684aeb876b4be8c2e8349312efd2c"></script>
